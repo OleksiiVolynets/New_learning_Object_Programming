@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Alex Volynets\\Projects C#\\Maths\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2AAFDF9E-CBEB-4192-89F1-D28427036D4D}|Maths\\Maths.csproj|d:\\alex volynets\\projects c#\\maths\\maths\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2AAFDF9E-CBEB-4192-89F1-D28427036D4D}|Maths\\Maths.csproj|solutionrelative:maths\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Alex Volynets\\Projects C#\\Maths\\Maths\\Program.cs",
+              "RelativeDocumentMoniker": "Maths\\Program.cs",
+              "ToolTip": "D:\\Alex Volynets\\Projects C#\\Maths\\Maths\\Program.cs",
+              "RelativeToolTip": "Maths\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T08:53:30.441Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

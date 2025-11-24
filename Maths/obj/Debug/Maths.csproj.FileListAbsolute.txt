@@ -1,0 +1,8 @@
+D:\Alex Volynets\Projects C#\Maths\Maths\bin\Debug\Maths.exe.config
+D:\Alex Volynets\Projects C#\Maths\Maths\bin\Debug\Maths.exe
+D:\Alex Volynets\Projects C#\Maths\Maths\bin\Debug\Maths.pdb
+D:\Alex Volynets\Projects C#\Maths\Maths\obj\Debug\Maths.csproj.AssemblyReference.cache
+D:\Alex Volynets\Projects C#\Maths\Maths\obj\Debug\Maths.csproj.CoreCompileInputs.cache
+D:\Alex Volynets\Projects C#\Maths\Maths\obj\Debug\Maths.exe
+D:\Alex Volynets\Projects C#\Maths\Maths\obj\Debug\Maths.pdb
+D:\Alex Volynets\Projects C#\Maths\Maths\obj\Debug\Maths.exe.config
